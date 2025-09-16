@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Web Builder - Professional Edition</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/canvas.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1 class="app-title">WebonCanvas AI</h1>
+        <button id="generateCodeBtn" class="btn btn-primary">Generate Code</button>
+    </header>
+
+    <main class="app-container">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Components</h2>
+            <div id="components-list" class="components-list">
+                <div class="component-item draggable" data-type="button">
+                    <span class="icon">🔘</span>
+                    <span class="label">Button</span>
+                </div>
+                <div class="component-item draggable" data-type="image">
+                    <span class="icon">🖼️</span>
+                    <span class="label">Image</span>
+                </div>
+                <div class="component-item draggable" data-type="text">
+                    <span class="icon">📝</span>
+                    <span class="label">Text Block</span>
+                </div>
+            </div>
+            <div class="ai-prompt-area">
+                <h3 class="ai-title">AI Assistant</h3>
+                <textarea id="ai-prompt-input" placeholder="Describe your layout or component and hit Enter..."></textarea>
+                <button id="ai-prompt-submit" class="btn btn-secondary">Create with AI</button>
+            </div>
+        </aside>
+
+        <section id="canvas" class="canvas">
+            <div class="canvas-grid-overlay"></div>
+        </section>
+
+        <section id="code-output" class="code-output">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="html">HTML</button>
+                <button class="tab-btn" data-tab="css">CSS</button>
+                <button class="tab-btn" data-tab="js">JS</button>
+            </div>
+            <pre><code id="code-content"></code></pre>
+        </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
